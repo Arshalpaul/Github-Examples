@@ -1,5 +1,6 @@
 name: Our_first_cronu_job
 on:
+  workflow_dispatch:
   schedule:
     - cron: '*/2 * * * *'
 
