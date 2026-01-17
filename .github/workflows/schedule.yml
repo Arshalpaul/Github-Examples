@@ -1,0 +1,11 @@
+name: Our_first_cronu_job
+on:
+  schedule:
+    - cron: '*/2 * * * *'
+
+jobs:
+  first_cronu_job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Echo current time
+        run: echo "The current server time is $(date)"
